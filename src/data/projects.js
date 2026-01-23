@@ -30,16 +30,6 @@ export const projects = [
     image: null,
   },
   {
-    title: 'Quality Analytics Dashboard',
-    description:
-      'Built a real-time quality analytics dashboard with AI-powered insights and anomaly detection. Reduced defect detection time by 60%.',
-    technologies: ['Power BI', 'Python', 'SQL', 'Azure ML', 'Streamlit'],
-    github: 'https://github.com',
-    live: 'https://example.com',
-    category: 'Frontend',
-    image: null,
-  },
-  {
     title: 'Process Automation Suite',
     description:
       'Developed an intelligent process automation platform that uses AI to identify optimization opportunities and automate repetitive tasks.',
