@@ -31,9 +31,9 @@ const highlights = [
 
 const stats = [
   { value: '13+', label: 'Years Experience' },
-  { value: '50+', label: 'AI Solutions Built' },
-  { value: '100+', label: 'Process Optimizations' },
-  { value: '20+', label: 'Enterprise Clients' },
+  { value: '8', label: 'AI Solutions Built' },
+  { value: '1', label: 'Process Optimizations' },
+  { value: '0', label: 'Enterprise Clients' },
 ]
 
 function About() {
